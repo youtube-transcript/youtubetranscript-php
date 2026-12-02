@@ -1,5 +1,5 @@
 {
-  "name": "youtubetranscript-net/youtubetranscript",
+  "name": "youtubetranscript-net/youtubetranscript-net",
   "description": "Official PHP SDK for the YouTubeTranscript.net API: fetch YouTube transcripts, batches and library data.",
   "type": "library",
   "license": "MIT",

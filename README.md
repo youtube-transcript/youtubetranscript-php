@@ -9,7 +9,7 @@ Official PHP client for the [YouTubeTranscript.net API](https://youtubetranscrip
 ## Installation
 
 ```bash
-composer require youtubetranscript-net/youtubetranscript
+composer require youtubetranscript-net/youtubetranscript-net
 ```
 
 Create an API key in your account on youtubetranscript.net, then either pass it to the client or export it:
