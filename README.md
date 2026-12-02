@@ -1,6 +1,6 @@
 # YouTubeTranscript.net for PHP
 
-Official PHP client for the [YouTubeTranscript.net API](https://youtubetranscript.net/docs/api): get a YouTube video's transcript, run batches over many videos, a playlist or a channel, and manage your transcript library.
+Official PHP client for the [YouTubeTranscript.net API](https://youtubetranscript.net/api): get a YouTube video's transcript, run batches over many videos, a playlist or a channel, and manage your transcript library.
 
 - PHP 8.1 or newer
 - Runtime needs only `ext-curl` and `ext-json`
@@ -51,7 +51,7 @@ All arguments are optional.
 | `maxRetries` | `2` | Automatic retries, see [Retries](#retries). |
 | `transport` | curl | Your own `YouTubeTranscriptNet\Transport` implementation. |
 
-Every request carries `Authorization: Bearer <key>`, `User-Agent: youtubetranscript-net-php/0.1.0` and `Accept: application/json`.
+Every request carries `Authorization: Bearer <key>`, `User-Agent: youtubetranscript-net-php/0.1.1` and `Accept: application/json`.
 
 ## Methods
 

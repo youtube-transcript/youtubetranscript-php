@@ -143,7 +143,7 @@ final class ClientTest extends TestCase
         $request = $this->transport->requests[0];
         $this->assertSame('GET', $request->method);
         $this->assertSame('Bearer ytt_test_key', $request->header('Authorization'));
-        $this->assertSame('youtubetranscript-net-php/0.1.0', $request->header('User-Agent'));
+        $this->assertSame('youtubetranscript-net-php/0.1.1', $request->header('User-Agent'));
         $this->assertSame('application/json', $request->header('Accept'));
         $this->assertNull($request->header('Content-Type'));
         $this->assertNull($request->body);

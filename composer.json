@@ -11,11 +11,11 @@
     "api",
     "sdk"
   ],
-  "homepage": "https://youtubetranscript.net/docs/api",
+  "homepage": "https://youtubetranscript.net/api",
   "support": {
     "issues": "https://github.com/youtube-transcript/youtubetranscript-php/issues",
     "source": "https://github.com/youtube-transcript/youtubetranscript-php",
-    "docs": "https://youtubetranscript.net/docs/api"
+    "docs": "https://youtubetranscript.net/api"
   },
   "require": {
     "php": ">=8.1",

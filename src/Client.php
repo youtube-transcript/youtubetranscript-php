@@ -16,7 +16,7 @@ use YouTubeTranscriptNet\Resources\Transcripts;
  */
 final class Client
 {
-    public const VERSION = '0.1.0';
+    public const VERSION = '0.1.1';
     public const DEFAULT_BASE_URL = 'https://api.youtubetranscript.net';
 
     private const MAX_RETRY_AFTER = 60.0;
