@@ -12,7 +12,7 @@ Official PHP client for the [YouTubeTranscript.net API](https://youtubetranscrip
 composer require youtubetranscript-net/youtubetranscript-net
 ```
 
-Create an API key in your account on youtubetranscript.net, then either pass it to the client or export it:
+Create an API key in your account on youtubetranscript.net (it needs a [subscription or a credit pack](https://youtubetranscript.net/pricing)), then either pass it to the client or export it:
 
 ```bash
 export YTT_API_KEY="ytt_..."
